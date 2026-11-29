@@ -1,6 +1,6 @@
 # SingleM revision workflow
 
-This workflow accompanies the assembly-independent prokaryotic community analysis of the 19 seep biofilms. It separates third-party marker profiling from custom recovery and diversity analyses. The scripts are a portable reconstruction of the workstation workflow, not verbatim copies of its files. Before tagging a release, verify the reconstructed commands against the original execution logs and compare the regenerated tables with the original results.
+This workflow accompanies the assembly-independent prokaryotic community analysis of the 19 seep biofilms. It separates third-party marker profiling from custom recovery and diversity analyses. The scripts are a portable reconstruction of the workstation workflow, not verbatim copies of its files. The original workstation scripts are now separately archived in [scripts/workstation_revision/](../scripts/workstation_revision/), with exact checksums and [snapshot documentation](workstation_revision_reproducibility.md). Before tagging a release, verify the reconstructed commands against the original scripts and execution logs and compare the regenerated tables with the original results.
 
 ## Inputs and software
 

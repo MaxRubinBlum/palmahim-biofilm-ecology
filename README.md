@@ -226,7 +226,7 @@ The revision adds a parameterized SingleM workflow for the 19 raw metagenomes, o
 
 ## Competitive recruitment and genome representation (revision)
 
-The competitive mapping analysis compares the 565-MAG catalogue with all 19 pooled ATLAS assemblies, including exact MAG-equivalent contigs and redundant genome clusters. See [competitive mapping reproducibility](docs/competitive_mapping_reproducibility.md) for the recorded upstream mapping parameters, exact input checksums, validated downstream commands and interpretation limits. Analysis and figure scripts are under `scripts/competitive_mapping/`. The downstream numerical analysis was rerun against the exported workstation results; the exact upstream scripts and data still need archival deposition.
+The competitive mapping analysis compares the 565-MAG catalogue with all 19 pooled ATLAS assemblies, including exact MAG-equivalent contigs and redundant genome clusters. See [competitive mapping reproducibility](docs/competitive_mapping_reproducibility.md) for the recorded upstream mapping parameters, exact input checksums, validated downstream commands and interpretation limits. Analysis and figure scripts are under `scripts/competitive_mapping/`. The downstream numerical analysis was rerun against the exported workstation results. The 29 original upstream scripts are now preserved in [scripts/workstation_revision/](scripts/workstation_revision/), with a checksum manifest and [workstation snapshot documentation](docs/workstation_revision_reproducibility.md). Raw-read inputs, interactive command provenance and full upstream rerun validation remain to be archived or completed.
 
 ## Automated validation
 
