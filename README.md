@@ -224,6 +224,10 @@ Historical featureCounts commands recovered from original output headers are sto
 
 The revision adds a parameterized SingleM workflow for the 19 raw metagenomes, original ATLAS assemblies and 565 MAGs, together with marker-recovery validation, rarefied bacterial alpha diversity, marker-averaged beta diversity and comparison against the original MAG abundance profiles. See [SingleM reproducibility](docs/singlem_reproducibility.md) for input requirements, commands, analytical definitions and validation status. The new scripts are under `scripts/singlem/`; the consolidated code requires parity testing against the recorded workstation outputs before an archival release.
 
+## Competitive recruitment and genome representation (revision)
+
+The competitive mapping analysis compares the 565-MAG catalogue with all 19 pooled ATLAS assemblies, including exact MAG-equivalent contigs and redundant genome clusters. See [competitive mapping reproducibility](docs/competitive_mapping_reproducibility.md) for the recorded upstream mapping parameters, exact input checksums, validated downstream commands and interpretation limits. Analysis and figure scripts are under `scripts/competitive_mapping/`. The downstream numerical analysis was rerun against the exported workstation results; the exact upstream scripts and data still need archival deposition.
+
 ## Automated validation
 
 The GitHub Actions workflow [`.github/workflows/reproducibility.yml`](.github/workflows/reproducibility.yml) provides a reviewer-facing smoke test. It:
