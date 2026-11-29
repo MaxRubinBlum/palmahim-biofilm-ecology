@@ -23,7 +23,7 @@ python scripts/competitive_mapping/analyze_competitive.py \
 python scripts/competitive_mapping/plot_competitive.py
 ```
 
-The source_data and figures directories are generated locally. The analysis checks 19 samples, four mapping conditions, 565 MAGs, matched input read totals, recovery-category read and aligned-base sums, cluster-level mass conservation, genome-length division, and normalization of the abundance profiles. On the actual exported input it completed successfully; all 16 regenerated TSV outputs (including the decompressed abundance TSV) matched the original derived tables within numerical tolerance (rtol 1e-9, atol 1e-10). This validates downstream computations, not the entire upstream pipeline.
+The source_data and figures directories are generated locally. The analysis checks 19 samples, four mapping conditions, 565 MAGs, matched input read totals, recovery-category read and aligned-base sums, cluster-level mass conservation, genome-length division, and normalization of the abundance profiles. On the actual exported input it completed successfully; all 15 regenerated TSV outputs (including the decompressed abundance TSV) matched the original derived tables within numerical tolerance (rtol 1e-9, atol 1e-10). This validates downstream computations, not the entire upstream pipeline.
 
 ## Required archival inputs
 
