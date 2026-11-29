@@ -44,6 +44,23 @@ Archive members consumed:
 
 The cluster tables contain condition-specific Reads_ID97_MQ0 / Bases_ID97_MQ0 etc. columns and sparse rows from concatenation; extract only the columns matching each row's Identity and MAPQ before summation. All input percentages use individual read records, not paired fragments.
 
+### Generate the rpS3 input
+
+The original downstream script used to generate primary_bacterial_results.tsv is included at [scripts/rps3/analyze_rps3.py](../scripts/rps3/analyze_rps3.py). It additionally requires SciPy. Stage the original rpS3 and SingleM export archives and run:
+
+```bash
+mkdir -p /path/to/work/rps3_input /path/to/work/singlem_input
+tar -xzf /path/to/rps3_figure_data.tar.gz -C /path/to/work/rps3_input
+tar -xzf /path/to/singlem_figure_data.tar.gz -C /path/to/work/singlem_input
+python -m pip install scipy
+python scripts/rps3/analyze_rps3.py \
+  /path/to/work/rps3_input/rps3 \
+  /path/to/work/singlem_input \
+  /path/to/work/rps3_results
+```
+
+This script reconstructs the six AA97/99/100 × NT97/99 abundance matrices from the independent mate equivalence-class counts and checks parity with the exported matrices. It uses average fractional allocation to distinct compatible OTUs and effective-length normalization; exact MAG-contig linkage is distinguished from bin linkage. The primary bacterial marker table uses AA99/NT97, 100 rarefaction draws at each depth (seed 42, 10,000 records primary), and SingleM imperfect marker representation. OTUs are sequence clusters, not species. The companion dispersion test can be run with `Rscript scripts/rps3/dispersion.R /path/to/work/rps3_results`; its execution is still pending. The byte-identical downstream script has been archived, not the full raw-read marker search/mapping workflow, and this upload does not constitute a new rpS3 rerun.
+
 ## Upstream workflow (recorded commands and specifications)
 
 ATLAS v2.18.11 assemblies (metaSPAdes v3.15.3) and original VAMB v3.0.4 bin assignments and dRep 97.5% ANI cluster membership. Use original assembly FASTAs, original final MAG FASTAs, and the original raw paired FASTQs (same reads for both references). The assembly pool contains all 19 sample assemblies, including contigs outside bins; the final MAG reference contains the 565 dereplicated genomes. Do not substitute only the cobinning reference (which excluded shorter contigs). Verify unique contig identifiers in both reference FASTAs. The exact sequence audit uses uppercase sequences and canonical SHA256 of forward/reverse-complement DNA to identify exact full-contig counterparts; distinguish physical exact MAG counterparts from other contigs in representative/redundant bins. Preserve the original exact matches, contig-to-bin/cluster mapping, and MAG lengths with their checksums.
