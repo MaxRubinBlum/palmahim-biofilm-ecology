@@ -1,3 +1,5 @@
+> **Superseded figure/display definition:** see [final C1 workflow and Figure 4](c1_network_final.md). The original unrestricted analysis below remains reproducible and is retained as historical provenance.
+
 # Revised C1 metabolic complementarity and Figure 4
 
 This revision preserves the original analysis scripts and original guild assignments. The new workflow separates potential C1 generation, oxidative utilization, and carbon assimilation. It does not infer metabolite release, transfer, uptake, reaction rates, or activity.
