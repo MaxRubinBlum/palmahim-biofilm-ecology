@@ -1,5 +1,7 @@
 # Palmahim seep biofilm ecology analyses
 
+> **Manuscript revision:** The repository is public. The `main` branch preserves the original workflow; the [public working revision](https://github.com/MaxRubinBlum/palmahim-biofilm-ecology/tree/revision-singlem), including the revised figures and additional validation, is documented in the [revision reproducibility inventory](https://github.com/MaxRubinBlum/palmahim-biofilm-ecology/blob/revision-singlem/docs/revision_inventory.md) and tracked in [draft PR #3](https://github.com/MaxRubinBlum/palmahim-biofilm-ecology/pull/3). The final release will follow manuscript finalization.
+
 [![reproducibility-smoke-test](https://github.com/MaxRubinBlum/palmahim-biofilm-ecology/actions/workflows/reproducibility.yml/badge.svg)](https://github.com/MaxRubinBlum/palmahim-biofilm-ecology/actions/workflows/reproducibility.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.11-3.13](https://img.shields.io/badge/Python-3.11--3.13-blue.svg)](requirements.txt)
