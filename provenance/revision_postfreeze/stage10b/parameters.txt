@@ -1,0 +1,4 @@
+pairs_per_gene=30
+k=10
+threads=16
+Bowtie2 --very-sensitive --reorder; original Stage 10 indices

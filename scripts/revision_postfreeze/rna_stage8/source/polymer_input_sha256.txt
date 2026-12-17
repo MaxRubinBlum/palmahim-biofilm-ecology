@@ -1,0 +1,5 @@
+adb4e77df20a4649ae695ac58141b6b6ed43ae36cc99e6f8bd1583920f5249a5  ../Polymer_localization_parallel.tar.gz
+9a8a29981ade787d02c07ec7c2741cc10fb0644764257e254579702c9ddb618b  ../CAZyme_MEROPS_stage1.zip
+5010713666d65bb6bae71ca57e7ff2942cde8532af888d7cff55be7183000eae  ../Supplementary_Tables.zip
+7af4d5e7108f791ebe071e9603cc5fe2c31247ed6337f9e662d94dbd65b143b0  ../B12_ecology_checkpoint.zip
+12523fa8148a5274ed343436b321a9a3889c787e08463868409bfc6e12bed15f  ../all.hits(6).txt

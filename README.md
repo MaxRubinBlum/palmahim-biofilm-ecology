@@ -10,12 +10,14 @@ This repository records the manuscript-specific statistical, aggregation, networ
 
 > **For editors and reviewers:** the repository includes source code, a self-contained simulated demo dataset, expected demo outputs, environment specifications, an MIT license, figure-by-figure provenance, numerical validation against Supplementary Table S5, and automated smoke tests. See [`docs/nature_software_checklist.md`](docs/nature_software_checklist.md) for a direct mapping to the Nature Research Code and Software Submission Checklist.
 
+> **Revision workspace (17 December 2026).** This public branch is the working revision, not the final software release. Start with the [current reproducibility inventory](docs/revision_inventory.md) for revised figures, analysis scripts, validation results, archive dependencies and the finalization checklist. The original analysis map below is retained as historical provenance. The draft [PR #3](https://github.com/MaxRubinBlum/palmahim-biofilm-ecology/pull/3) tracks this revision; the `main` branch preserves the original workflow.
+
 ## Reviewer quick start
 
 The quickest way to test the custom analysis code does **not** require the manuscript data.
 
 ```bash
-git clone https://github.com/MaxRubinBlum/palmahim-biofilm-ecology.git
+git clone --branch revision-singlem https://github.com/MaxRubinBlum/palmahim-biofilm-ecology.git
 cd palmahim-biofilm-ecology
 
 python -m venv .venv
@@ -105,7 +107,7 @@ Rscript scripts/02b_beta_diversity_permutation_tests.R \
   outputs/demo
 ```
 
-## Reproducing the central manuscript analysis
+## Reproducing the original central manuscript analysis (historical)
 
 The central custom analyses can be reconstructed from manuscript Supplementary Tables S3 and S4. During peer review these tables accompany the submission; after publication they are the canonical public data source.
 
@@ -160,7 +162,9 @@ For the exact S5 redundancy rows, select the curated columns `Methanotroph`, `Su
 
 See [`docs/reproducibility_validation.md`](docs/reproducibility_validation.md) for the numerical cross-check against the manuscript output.
 
-## Analysis map
+## Original analysis map (historical)
+
+For revised analysis and figure sources, use the [current revision inventory](docs/revision_inventory.md).
 
 | Script / provenance item | Analysis | Manuscript output |
 |---|---|---|
@@ -219,6 +223,14 @@ Historical featureCounts commands recovered from original output headers are sto
 - The C1 network represents **potential metabolic handoffs**, not measured metabolite flux.
 - CLR correlations annotate support for C1 edges but do not define biological edge inclusion.
 - Supplementary Fig. 3 uses one mean dissimilarity value per biofilm for paired Wilcoxon tests, avoiding pseudoreplication of all pairwise distances.
+
+## Assembly-independent community analysis (SingleM)
+
+The revision adds a parameterized SingleM workflow for the 19 raw metagenomes, original ATLAS assemblies and 565 MAGs, together with marker-recovery validation, rarefied bacterial alpha diversity, marker-averaged beta diversity and comparison against the original MAG abundance profiles. See [SingleM reproducibility](docs/singlem_reproducibility.md) for input requirements, commands, analytical definitions and validation status. The new scripts are under `scripts/singlem/`; the consolidated code requires parity testing against the recorded workstation outputs before an archival release.
+
+## Competitive recruitment and genome representation (revision)
+
+The competitive mapping analysis compares the 565-MAG catalogue with all 19 pooled ATLAS assemblies, including exact MAG-equivalent contigs and redundant genome clusters. See [competitive mapping reproducibility](docs/competitive_mapping_reproducibility.md) for the recorded upstream mapping parameters, exact input checksums, validated downstream commands and interpretation limits. Analysis and figure scripts are under `scripts/competitive_mapping/`. The downstream numerical analysis was rerun against the exported workstation results. The 29 original upstream scripts are now preserved in [scripts/workstation_revision/](scripts/workstation_revision/), with a checksum manifest and [workstation snapshot documentation](docs/workstation_revision_reproducibility.md). Raw-read inputs, interactive command provenance and full upstream rerun validation remain to be archived or completed.
 
 ## Automated validation
 

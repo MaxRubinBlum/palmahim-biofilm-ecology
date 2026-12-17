@@ -1,0 +1,3 @@
+gene	MAG	axis	marker	evidence	Chr	Start	End	Strand	Length	coordinates_verified	PT9	PT10	PT9_TPM	PT10_TPM	status	scope
+MAG124_290_2	MAG124	extracellular_glycan	MAG124_GH16	targeted domain and catalytic motif audit; SignalP discrepancy unresolved	MAG124_290	662.0	2614.0	-	1953.0	True	3977.0	2278.0	333.1045518374259	210.5878283336424	coordinate_verified	subset
+MAG124_5_27	MAG124	extracellular_glycan	MAG124_GH16	targeted domain and catalytic motif audit; SignalP discrepancy unresolved	MAG124_5	24182.0	26338.0	-	2157.0	True	3734.0	2408.0	283.17270416199733	201.55247105618383	coordinate_verified	subset
