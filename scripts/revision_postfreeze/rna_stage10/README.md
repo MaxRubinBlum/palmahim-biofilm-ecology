@@ -1,0 +1,29 @@
+# Stage 10: controlled competitive RNA recruitment
+
+Run from `/media/bioinf/C_12TB/26_biofilms/revision` in the existing environment containing Bowtie2, samtools, featureCounts **1.6.2**, Python/pandas/NumPy.
+
+```bash
+conda activate rps3
+unzip RNA_competitive_stage10.zip
+bash RNA_competitive_stage10/run_stage10.sh preflight
+```
+
+Inspect `RNA_competitive_stage10/samples.tsv`, `references.tsv`, and `preflight/original_mapping_commands.tsv`. The preflight looks up original paired read names in the existing filtered BAM @PG command; unresolved paths are left blank, not inferred from sample labels. Fill blanks with the exact original RNA inputs (PM39 is not necessarily a file named PM39). If BAM provenance contains temporary pipe paths or lacks commands, inspect original mapping scripts/logs. Confirm `--very-sensitive` paired-end default Bowtie2 parameters and input preprocessing from original commands. If nondefault arguments were used, stop and reconcile before running. The references default to the previously prepared DNA catalogue and pooled 19 assemblies, with original assembly metadata. Edit paths if necessary. The MAG sequence IDs and lengths must match the original RNA BAM dictionary, including its order; if the original Bowtie2 index is available, prefer `bowtie2-inspect ORIGINAL_INDEX > original_RNA_MAG.fasta` and set that as MAG_fasta. Verify original sequence identity independently if possible; matching lengths alone do not prove sequence identity. The baseline count parity gate provides a further check, not proof of exact sequence identity.
+
+```bash
+bash RNA_competitive_stage10/run_stage10.sh run
+```
+
+Return `RNA_competitive_stage10_results.tar.gz`, or `RNA_competitive_stage10_baseline_review.tar.gz` if baseline reproduction fails. If preflight cannot resolve paths, return the two TSVs and the mapping command TSV (not entire BAM headers). Any version mismatch must be resolved explicitly. Existing results/reference dirs are never overwritten. Large indexes, FASTAs, BAMs and full counts stay on workstation. Ensure sufficient disk/RAM; index building and six new mappings are computationally heavier than previous RNA extractions. Adjust THREADS and SORT_THREADS for available resources. Full-assembly annotation and remapping DNA are not needed.
+
+## Reference and counting design
+
+Use the original 565 MAG contigs, ordered as the original RNA reference; add every contig from all 19 original assemblies except full-length exact forward/reverse-complement counterparts of any MAG contig (SHA256 canonical sequence). Preserve all nonidentical contigs and duplicate sequences among original MAGs or among additional assembly contigs; exact counterpart removal is restricted to MAG matches. This is a MAG-plus-assembly union, not the literal unmodified pooled assembly. Report number/length of omitted exact copies, retained non-MAG contigs and MAG contigs without exact counterparts. Additional contigs receive ASM__ prefix and original status is tracked; identical assembly copies are not independent observations. Assembly contig IDs/lengths and all 19 samples must reconcile with original assembly metadata. No nonidentical redundant-bin CDS is projected onto a MAG.
+
+Both arms use Bowtie2 --very-sensitive (default end-to-end paired alignment), --reorder for consecutive mate processing, same read files, same reference-specific index build and same filtering. Stream primary paired records, independently summarize **both** mates concordant on same contig at MAPQ0 and both mates MAPQ>=20. Q20 pair counts partition into MAG and additional contig categories. The BAM for featureCounts retains the historical per-record proper-pair MAPQ>=20 filter (primary mapped records with mapped mate), so a mate can be removed individually. Strict both-mate recruitment statistics are separate from legacy gene-count filtering. Retain all qualifying records, including additional contigs. Use exact frozen SAF and `featureCounts -p -B -C -s 2 -F SAF`, version 1.6.2; additional assembly reads are not assigned MAG CDS. Record mapping stats and featureCounts summaries. No RNA reads on non-MAG CDS quantified, no inference about their functions. Compare counts to accepted matrix first, requiring exact CDS IDs, coordinates, order, and counts. The script stops if baseline differs. Confirm matched input pair totals across both arms. Mapping identity threshold is not changed or borrowed from DNA analysis. No rRNA filtering introduced. `--reorder` is necessary for grouping consecutive mates; malformed pairs or duplicate adjacent read names cause failure rather than silent miscount.
+
+## Frozen comparison
+
+All three libraries separate. 86,032 distinct CDS from RNA freeze, stage 7b and stage 8, source overlaps exact for IDs, coordinates and counts. 70,743 unique figure/marker/MAG/gene memberships from accepted main and supplementary artwork; verify all membership IDs are included. Calculate per-reference RPK sum over all original MAG CDS, MAG-assigned TPM, target CDS TPM and >=5-fragment detection. For figure markers, deduplicate within each category and compute mean qualifying TPM per recovered CDS divided by total MAG TPM as before. Additional contigs lack comparable CDS annotation and are excluded from TPM denominator: MAG-relative TPM is not a fraction of whole-community transcription. Use pair recruitment to describe reference coverage; no matched read transition claims from aggregate differences. No differential-expression tests; original figures frozen until sensitivity results reviewed.
+
+Source archive SHA256 and per-file package checksums included. Actual mapping, index build, and count parity can only be tested on workstation. Baseline rerun uses a reconstructed index and documented default options, not guaranteed exact parity. Preflight requires actual original read and reference paths; no assumed raw sample naming.

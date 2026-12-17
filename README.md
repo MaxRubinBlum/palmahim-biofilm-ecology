@@ -10,12 +10,14 @@ This repository records the manuscript-specific statistical, aggregation, networ
 
 > **For editors and reviewers:** the repository includes source code, a self-contained simulated demo dataset, expected demo outputs, environment specifications, an MIT license, figure-by-figure provenance, numerical validation against Supplementary Table S5, and automated smoke tests. See [`docs/nature_software_checklist.md`](docs/nature_software_checklist.md) for a direct mapping to the Nature Research Code and Software Submission Checklist.
 
+> **Revision workspace (17 December 2026).** This public branch is the working revision, not the final software release. Start with the [current reproducibility inventory](docs/revision_inventory.md) for revised figures, analysis scripts, validation results, archive dependencies and the finalization checklist. The original analysis map below is retained as historical provenance. The draft [PR #3](https://github.com/MaxRubinBlum/palmahim-biofilm-ecology/pull/3) tracks this revision; the `main` branch preserves the original workflow.
+
 ## Reviewer quick start
 
 The quickest way to test the custom analysis code does **not** require the manuscript data.
 
 ```bash
-git clone https://github.com/MaxRubinBlum/palmahim-biofilm-ecology.git
+git clone --branch revision-singlem https://github.com/MaxRubinBlum/palmahim-biofilm-ecology.git
 cd palmahim-biofilm-ecology
 
 python -m venv .venv
@@ -105,7 +107,7 @@ Rscript scripts/02b_beta_diversity_permutation_tests.R \
   outputs/demo
 ```
 
-## Reproducing the central manuscript analysis
+## Reproducing the original central manuscript analysis (historical)
 
 The central custom analyses can be reconstructed from manuscript Supplementary Tables S3 and S4. During peer review these tables accompany the submission; after publication they are the canonical public data source.
 
@@ -160,7 +162,9 @@ For the exact S5 redundancy rows, select the curated columns `Methanotroph`, `Su
 
 See [`docs/reproducibility_validation.md`](docs/reproducibility_validation.md) for the numerical cross-check against the manuscript output.
 
-## Analysis map
+## Original analysis map (historical)
+
+For revised analysis and figure sources, use the [current revision inventory](docs/revision_inventory.md).
 
 | Script / provenance item | Analysis | Manuscript output |
 |---|---|---|
