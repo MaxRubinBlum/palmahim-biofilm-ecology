@@ -1,0 +1,34 @@
+check	observed	expected	status	source
+MAG-relative sums across all 19 samples	True	True	PASS	Figure_3/MAG_abundance_pct.tsv
+Fig3 all 240 calculated links match	True	True	PASS	Figure_3/trait and abundance matrices + links
+Fig3 display threshold	True	True	PASS	Figure_3/taxon_trait_links.tsv
+Fig4 focused candidate count	8611	8611	PASS	Figure_4/complete_non_MMO_recipients.tsv
+Fig4 unrestricted count	13244	13244	PASS	Supporting/C1_network/projected_edges_complete.tsv
+Fig4 displayed subset inclusion	True	True	PASS	Figure_4 & Supporting/C1_network edge lists
+Fig4 all 8611 focused edges shared-sample count	True	True	PASS	Figure_3 abundance and Figure_4 focused edges
+Fig4 all 8611 geometric abundance values	True	True	PASS	Figure_3 abundance and Figure_4 focused edges
+Fig4 label vector 1–17	['MAG100', 'MAG054', 'MAG098', 'MAG087', 'MAG477', 'MAG034', 'MAG104', 'MAG103', 'MAG028', 'MAG116', 'MAG049', 'MAG384', 'MAG133', 'MAG373', 'MAG377', 'MAG296', 'MAG012']	['MAG100', 'MAG054', 'MAG098', 'MAG087', 'MAG477', 'MAG034', 'MAG104', 'MAG103', 'MAG028', 'MAG116', 'MAG049', 'MAG384', 'MAG133', 'MAG373', 'MAG377', 'MAG296', 'MAG012']	PASS	Figure_4/02_nodes.tsv; Fig. 4 legend
+Fig4 panels b/c category counts	[51, 53, 60, 9, 2, 24, 32, 20]	[51, 53, 60, 9, 2, 24, 32, 20]	PASS	Figure_4/MAG_panel_membership.tsv
+Formate plus sulfur-and-carbon coverage 0.1%	19	19	PASS	Supporting/C1_order_nulls/coverage_summary.tsv
+coverage 1%	17	17	PASS	same
+Order-conditioned null deviation <1%	True	True	PASS	Supporting/C1_order_nulls/conditional_null_summary.tsv
+S3 unrestricted null P	0.6013	0.6013	PASS	Supplementary_Figure_S3/null_plot_data.tsv
+methane_oxidation eligible pairs	113	113	PASS	Supporting/Ecology_replacement_stage/original_between_habitat_turnover.tsv
+methane_oxidation MAG turnover	0.83803232033	0.83803232033	PASS	same
+methane_oxidation order turnover	0.0	0	PASS	same
+sulfur_oxidation eligible pairs	113	113	PASS	Supporting/Ecology_replacement_stage/original_between_habitat_turnover.tsv
+sulfur_oxidation MAG turnover	0.822337982292	0.822337982292	PASS	same
+sulfur_oxidation order turnover	0.669439618692	0.669439618692	PASS	same
+CAZymes canonical complete-MMO eligible CDS	968	968	PASS	Supporting/Polymer_interaction/*_distinct_CDS_per_MAG.tsv
+CAZymes canonical complete-MMO extracellular CDS	17	17	PASS	same
+MEROPS canonical complete-MMO eligible CDS	2181	2181	PASS	Supporting/Polymer_interaction/*_distinct_CDS_per_MAG.tsv
+MEROPS canonical complete-MMO extracellular CDS	5	5	PASS	same
+Oxidative DsrAB validated pair count	84	84	PASS	Supporting/Dsr/DsrAB_paired_phylogenetic_evidence.tsv
+Figure 6: all displayed marker means (fraction of MAG TPM)	True	True	PASS	Figure_6/functional data
+MAG124 assigned TPM share PT9	72.50315142	72.50315142	PASS	Figure_6/population_data.tsv
+MAG124 assigned TPM share PT10	67.46204233	67.462	PASS	Figure_6/population_data.tsv
+Figure 7: all displayed marker means (fraction of MAG TPM)	True	True	PASS	Figure_7/functional data
+RNA sensitivity retention PT9	7.3	7.3	PASS	Supporting/RNA_competitive/library_CDS_summary.tsv
+RNA sensitivity retention PT10	1.0	1.0	PASS	Supporting/RNA_competitive/library_CDS_summary.tsv
+RNA sensitivity retention PM39	7.0	7.0	PASS	Supporting/RNA_competitive/library_CDS_summary.tsv
+additional contig count	2754388	2754388	PASS	Supporting/RNA_competitive/reference_summary.tsv

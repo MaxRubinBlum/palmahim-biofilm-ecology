@@ -98,12 +98,11 @@ for t,(y,h) in M.items():
     box(xmid,wm,y,h,fill,colors[t],t,fs=10.6)
 for x,w,t in [(xleft,wl,'Metabolic capacities'),(xmid,wm,'Taxonomic orders'),(xright,wr,'Biofilm-associated machinery')]:
     ax.text(x+w/2,8.92,t,ha='center',va='center',fontsize=12.5,weight='semibold')
-ax.text(.20,.76,'Ribbon width: square root of mean MAG-relative abundance of carriers (%)',ha='left',va='center',fontsize=10)
+ax.text(.20,.76,'Mean MAG-relative abundance (%)',ha='left',va='center',fontsize=10)
 for j,v in enumerate([.1,1,10,30]):
     x=.22+j*1.32; y=.37
     ax.plot([x,x+.56],[y,y],color='#777777',lw=72*k*np.sqrt(v),solid_capstyle='butt')
     ax.text(x+.65,y,f'{v:g}',va='center',fontsize=9.5)
-ax.text(6.0,.53,'Links ≥0.1% shown; traits overlap.\nIndependent associations, not metabolic flows.',fontsize=9.5,va='center',ha='left',color='#444444')
 for ext in ['pdf','svg','png']:
     fig.savefig(root/f'Figure_3_revised.{ext}',dpi=400,facecolor='white')
 plt.close(fig)

@@ -1,5 +1,7 @@
 # Reproducibility validation against manuscript supplementary outputs
 
+**Historical reconstruction and demo validation.** For the current 30 December 2026 snapshot, use the [exact archive verification, 124-sheet inventory and 59 direct worksheet comparisons](../README.md#reproducibility) and [figure replay and checksums](../provenance/submission_final/). The exploratory legacy sample-level tests do not establish substrate effects or above-null conservation.
+
 The central custom analysis inputs were independently reconstructed from the final processed manuscript data and checked against Supplementary Table S5. For the public repository, the same inputs are generated reproducibly from the published Supplementary Tables S3 and S4 using `scripts/00_prepare_reproducibility_inputs.py`; duplicate wide TSV matrices are therefore not stored in version control.
 
 ## Source-data validation

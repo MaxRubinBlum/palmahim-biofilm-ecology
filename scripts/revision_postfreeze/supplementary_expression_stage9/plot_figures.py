@@ -17,7 +17,7 @@ def color(f,k):
     if f=='Peptidases':return '#b66f2c' if 'extracellular' in k.lower() else '#668b70'
     return '#8e8e8e' if 'ambiguous' in k else '#745399'
 def draw(f,ks):
-    ns=SEL[SEL.figure==f].groupby('panel').size(); heights=[ns['Eggs']*.40,ns['Plastic']*.245];rowmax=max(heights);H=rowmax+2.55;pw=1.65+1.6+len(ks)*.45+.25;W=2*pw+.40;fig=plt.figure(figsize=(W,H),facecolor='white');top=1-1.55/H
+    ns=SEL[SEL.figure==f].groupby('panel').size(); heights=[ns['Eggs']*.40,ns['Plastic']*.245];rowmax=max(heights);headerless=f in ('Interaction','CAZymes');top_margin=.45 if f=='Interaction' else 1.38 if f=='CAZymes' else 1.55;H=rowmax+top_margin+1.0;pw=1.65+1.6+len(ks)*.45+.25;W=2*pw+.40;fig=plt.figure(figsize=(W,H),facecolor='white');top=1-top_margin/H
     for n,(panel,samples) in enumerate([('Eggs',['PT9','PT10']),('Plastic',['PM39'])]):
         z=SEL[(SEL.figure==f)&(SEL.panel==panel)].sort_values(['max_RNA_pct','MAG'],ascending=[False,True]);mags=z.MAG.tolist();N=len(mags);h=heights[n]/H;left=(.12+n*(pw+.4)+1.65)/W;ax=fig.add_axes([left,top-h,1.6/W,h]);bx=fig.add_axes([left+1.8/W,top-h,len(ks)*.45/W,h],sharey=ax)
         for i,r in enumerate(z.itertuples(index=False)):
@@ -38,7 +38,8 @@ def draw(f,ks):
         for sp in ['top','left','right']:ax.spines[sp].set_visible(False)
         ax.spines['bottom'].set_color('#666666');bx.set_xlim(-.5,len(ks)-.5);bx.set_yticks([]);bx.set_xticks(range(len(ks)),[v for _,v in ks],rotation=45 if f!='Interaction' else 0,ha='left' if f!='Interaction' else 'center',rotation_mode='anchor',fontsize=8);bx.xaxis.tick_top();bx.tick_params(length=0,pad=4)
         for sp in bx.spines.values():sp.set_visible(False)
-        fig.text((.12+n*(pw+.4))/W,1-.16/H,'a' if n==0 else 'b',fontsize=12,fontweight='bold');fig.text(left,1-.16/H,'PT9 / PT10' if n==0 else 'PM39',fontsize=9)
+        fig.text((.12+n*(pw+.4))/W,1-.16/H,'a' if n==0 else 'b',fontsize=12,fontweight='bold')
+        if not headerless:fig.text(left,1-.16/H,'PT9 / PT10' if n==0 else 'PM39',fontsize=9)
     hs=[Line2D([],[],marker='o',ls='none',mfc='#555555',mec='none',ms=size(v),label=l) for v,l in zip([.001,.01,.1,1,10],['≤0.001','0.01','0.1','1','10'])];fig.legend(handles=hs,title='Mean CDS TPM (% of MAG TPM)',loc='lower center',bbox_to_anchor=(.68,.025/H),ncol=5,frameon=False,fontsize=8,title_fontsize=8.5,columnspacing=.8,handletextpad=.3);fig.legend(handles=[Patch(facecolor='#555555',label='PT9 / PM39'),Patch(facecolor='#bbbbbb',label='PT10')],loc='lower left',bbox_to_anchor=(.12/W,.025/H),ncol=2,frameon=False,fontsize=8,columnspacing=.8)
     for ext in ['pdf','svg','png']:fig.savefig(P/f'Supp_{f}.{ext}',dpi=240,facecolor='white',bbox_inches='tight',pad_inches=.15)
     plt.close(fig)

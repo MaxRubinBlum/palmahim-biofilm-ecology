@@ -39,10 +39,10 @@ def equivalent(a,b):
         except (ValueError,TypeError): return False
     return str(a)==str(b)
 
-def validate(s,t):
+def validate(s,t,metadata=None):
     result={}
     m=records(s/'manifest.tsv')
-    require(len(m)==336 and len(set(r['path'] for r in m))==336,'Expected 336 unique source manifest records')
+    require(len(m)==319 and len(set(r['path'] for r in m))==319,'Expected 319 unique source manifest records')
     for row in m:
         p=s/row['path']
         require(p.is_file() and p.stat().st_size==int(row['bytes']) and sha(p)==row['sha256'], f'Source mismatch: {row["path"]}')
@@ -51,15 +51,17 @@ def validate(s,t):
             require(len(raw.splitlines())-1==int(row['data_rows']),f'Row count mismatch: {p}')
     require(set(r['path'] for r in m)=={str(p.relative_to(s)) for p in s.rglob('*') if p.is_file()}-{'manifest.tsv','README.md'},'Source file coverage mismatch')
     result['source_verified_files']=len(m)
-    checks=records(t/'file_checksums.tsv')
+    checks=records((metadata/'workbook_checksums.tsv') if metadata else (t/'file_checksums.tsv'))
     require(len(checks)==9,'Expected all nine supplementary workbooks')
     for r in checks:
         p=t/r['file']; require(p.is_file() and sha(p)==r['sha256'] and p.stat().st_size==int(r['bytes']),f'Workbook mismatch: {p}')
     result['workbooks_verified']=len(checks)
-    n=0; wm=records(t/'workbook_manifest.tsv')
+    n=0; wm=records((metadata or t)/'workbook_manifest.tsv')
     for p in sorted(t.glob('*.xlsx')):
         wb=openpyxl.load_workbook(p,read_only=True,data_only=False)
-        for row in (r for r in wm if r['Workbook']==p.name):
+        sheet_records=[r for r in wm if r['Workbook']==p.name]
+        require(len(sheet_records)==len(wb.sheetnames) and {r['New worksheet'] for r in sheet_records}==set(wb.sheetnames),f'Workbook sheet inventory mismatch: {p.name}')
+        for row in sheet_records:
             src=s/row['Source in Source Data archive']
             sheet=wb[row['New worksheet']]
             if not src.is_file():
@@ -69,7 +71,9 @@ def validate(s,t):
                 for i,(a,b) in enumerate(zip_longest(sheet.values,csv.reader(f,delimiter='\t'),fillvalue=()),1):
                     require(all(equivalent(v,z) for v,z in zip_longest(a,b,fillvalue=None)),f'Sheet mismatch {p.name}/{sheet.title} row {i}')
         wb.close()
-    require(n==42,'Expected 42 direct sheet-to-source comparisons')
+    require(n==59,'Expected 59 direct sheet-to-source comparisons')
+    result['worksheets_indexed']=len(wm)
+    require(len(wm)==124,'Expected 124 worksheets in workbook manifest')
     result['worksheet_comparisons']=n
     def read(p,**kw): return pd.read_csv(s/p,sep='\t',**kw)
     def check(name,value,expected,tol=1e-6):
@@ -144,9 +148,15 @@ def validate(s,t):
     return result
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--source-data',type=Path,required=True);p.add_argument('--tables',type=Path,required=True);p.add_argument('--report',type=Path);a=p.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--source-data',type=Path,required=True);p.add_argument('--tables',type=Path,required=True);p.add_argument('--report',type=Path);p.add_argument('--metadata',type=Path,default=Path(__file__).resolve().parents[2]/'provenance/submission_final',help='Directory with exact archive and workbook hashes and source crosswalk');a=p.parse_args()
+    expected={name: digest for digest,name in (line.split(maxsplit=1) for line in (a.metadata/'archives.sha256').read_text().splitlines() if line.strip())}
+    for path,name in [(a.source_data,'Palmahim_Source_Data.zip'),(a.tables,'Palmahim_Supplementary_Tables_final.zip')]:
+        require(sha(path)==expected[name],f'Archive SHA256 mismatch: {path}')
     with tempfile.TemporaryDirectory() as tmp:
-        w=Path(tmp);unpack(a.source_data,w/'source');unpack(a.tables,w/'tables');r=validate(w/'source',w/'tables')
+        w=Path(tmp);unpack(a.source_data,w/'source');unpack(a.tables,w/'tables')
+        require(sha(w/'source/manifest.tsv')==sha(a.metadata/'source_manifest.tsv'),'Source manifest differs from repository snapshot')
+        r=validate(w/'source',w/'tables',a.metadata)
     text=json.dumps(r,indent=2,sort_keys=True)+'\n';print(text,end='')
-    if a.report:a.report.write_text(text)
+    if a.report:
+        a.report.parent.mkdir(parents=True,exist_ok=True);a.report.write_text(text)
 if __name__=='__main__':main()

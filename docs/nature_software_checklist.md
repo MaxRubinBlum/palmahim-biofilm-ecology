@@ -1,6 +1,6 @@
 # Nature Research Code and Software Submission Checklist mapping
 
-For the December 29 submission-final snapshot, begin with the [final analysis inventory](revision_inventory.md) and [exact archive verification and figure replay](../README.md#reproducibility). The original demo remains a synthetic smoke test, and the final archive tests require the two exact ZIPs accompanying the manuscript. Local validation covers 331 files, nine workbooks, 42 worksheets, eight figure replay groups and 25 yield comparisons.
+For the December 30 synchronized submission-final snapshot, begin with the [final analysis inventory](revision_inventory.md) and [exact archive verification and figure replay](../README.md#reproducibility). The original demo remains a synthetic smoke test, and the final archive tests require the two exact ZIPs accompanying the manuscript. Local validation covers 319 registered source files, nine workbooks, 124 indexed worksheets (59 direct source comparisons), 63 exact figure export hashes, eight figure replay groups, 33 extended numerical checks and 25 yield comparisons.
 
 This repository is a collection of manuscript-specific analysis and figure-generation scripts rather than a standalone software package. The table below maps the Nature Research software checklist to concrete repository resources so that editors and reviewers can quickly verify each item.
 
@@ -8,14 +8,14 @@ This repository is a collection of manuscript-specific analysis and figure-gener
 |---|---|
 | Compiled standalone software and/or source code | Source code in [`scripts/`](../scripts/) |
 | Small simulated or real dataset to demo the code | Synthetic reviewer dataset in [`demo/`](../demo/) |
-| All software dependencies and operating systems, including version numbers | [`README.md`](../README.md), `System requirements`; [`requirements.txt`](../requirements.txt); [`environment.yml`](../environment.yml) |
+| All software dependencies and operating systems, including version numbers | [`README.md`](../README.md), `Installation`; [`requirements.txt`](../requirements.txt); [`environment.yml`](../environment.yml) |
 | Versions the software has been tested on | GitHub Actions workflow [`.github/workflows/reproducibility.yml`](../.github/workflows/reproducibility.yml): Ubuntu 24.04, Python 3.11/3.12/3.13, R 4.4 companion test |
-| Required non-standard hardware | None for the reviewer demo or downstream custom analyses; see `System requirements` in the README |
+| Required non-standard hardware | None for the reviewer demo or downstream custom analyses; see `Installation` in the README |
 | Installation instructions | `Installation` in [`README.md`](../README.md) |
 | Typical install time | `Installation` in [`README.md`](../README.md) |
-| Demo instructions | [`demo/README.md`](../demo/README.md) and `Reviewer quick start` in the main README |
+| Demo instructions | [`demo/README.md`](../demo/README.md) and `Reproducibility` in the main README |
 | Expected demo output | [`demo/expected_metrics.json`](../demo/expected_metrics.json) and [`demo/README.md`](../demo/README.md) |
-| Expected demo run time | `Reviewer quick start` / `Demo` in [`README.md`](../README.md); runtime is also printed by `scripts/run_demo.py` |
+| Expected demo run time | `Reproducibility` / `Demo` in [`README.md`](../README.md); runtime is also printed by `scripts/run_demo.py` |
 | Instructions for use on data | [`data/README.md`](../data/README.md), [`docs/analysis_manifest.md`](analysis_manifest.md), and command examples in the main README |
 | Reproduction instructions | [`docs/analysis_manifest.md`](analysis_manifest.md) and [`docs/reproducibility_validation.md`](reproducibility_validation.md) |
 | Software license | [`LICENSE`](../LICENSE) - MIT License |

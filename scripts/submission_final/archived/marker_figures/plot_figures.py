@@ -23,7 +23,7 @@ starts=[np.flatnonzero(meta.values==g)[0] for g in groups]
 ends=[np.flatnonzero(meta.values==g)[-1] for g in groups]
 
 def markpanel(ax,letter,title):
-    ax.set_title(title,loc='left',fontsize=10.5,fontweight='semibold',pad=10)
+    # The final caption explains panel content; omit redundant headings.
     ax.text(-.055,1.045,letter,transform=ax.transAxes,fontsize=12,fontweight='bold',ha='right',va='bottom')
 
 def sampleaxis(ax):

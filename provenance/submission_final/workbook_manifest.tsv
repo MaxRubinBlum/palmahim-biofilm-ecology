@@ -1,11 +1,31 @@
 Workbook	New worksheet	Data rows	Columns	Source in Source Data archive	Interpretation
-Supplementary_Table_S1_Operational_Definitions.xlsx	Final revision guide	5	2	Final revision	Navigation and scope.
-Supplementary_Table_S1_Operational_Definitions.xlsx	Final definitions	16	3	Final manuscript / Supplementary Methods; derived summary as indicated	Operational clarifications; detailed revised definitions and original historical rules are retained.
+Supplementary_Table_S1_Operational_Definitions.xlsx	Table notes	8	2		Reader-facing scope, worksheet index and definitions.
+Supplementary_Table_S1_Operational_Definitions.xlsx	Metabolic evidence definitions	19	6		Curated criteria and classification definitions; Supplementary Methods.
+Supplementary_Table_S1_Operational_Definitions.xlsx	Guild and trait definitions	33	5		Curated criteria and classification definitions; Supplementary Methods.
+Supplementary_Table_S1_Operational_Definitions.xlsx	Analysis definitions	16	3	Final manuscript / Supplementary Methods; derived summary as indicated	Operational clarifications; detailed revised definitions and original historical rules are retained.
 Supplementary_Table_S1_Operational_Definitions.xlsx	Transport KO roles	46	3	Supporting/Transporters/transport_system_definitions.tsv	Exact KO-role definitions used in stage 8.
-Supplementary_Table_S2_Software_and_Parameters.xlsx	Final revision guide	4	2	Final revision	Navigation and scope.
-Supplementary_Table_S2_Software_and_Parameters.xlsx	Final software and settings	14	4	Final manuscript / Supplementary Methods; derived summary as indicated	Current settings override historical software sheet where they differ; verify unrecorded versions before submission.
-Supplementary_Table_S3_ATLAS_Summary.xlsx	Final revision guide	11	2	Final revision	Navigation and scope.
+Supplementary_Table_S2_Software_and_Parameters.xlsx	Table notes	6	2		Reader-facing scope, worksheet index and definitions.
+Supplementary_Table_S2_Software_and_Parameters.xlsx	Workflow settings	14	4	Final manuscript / Supplementary Methods; derived summary as indicated	Current settings override historical software sheet where they differ; verify unrecorded versions before submission.
+Supplementary_Table_S2_Software_and_Parameters.xlsx	Software and databases	23	4		Recorded software, settings and analytical parameters; Supplementary Methods.
+Supplementary_Table_S2_Software_and_Parameters.xlsx	Specialized analyses	9	5		Recorded software, settings and analytical parameters; Supplementary Methods.
+Supplementary_Table_S3_ATLAS_Summary.xlsx	Table notes	19	2		Reader-facing scope, worksheet index and definitions. Decimal display precision explained.
 Supplementary_Table_S3_ATLAS_Summary.xlsx	Sample inventory	19	4	Supporting/Sample_structure/sample_inventory.tsv	Sampling-object IDs reflect non-independent subsampling.
+Supplementary_Table_S3_ATLAS_Summary.xlsx	genome_quality	565	56		Original MAG, assembly or recruitment worksheet; Table S3 and Supplementary Methods.
+Supplementary_Table_S3_ATLAS_Summary.xlsx	Primary_recruitment	19	17		Original MAG, assembly or recruitment worksheet; Table S3 and Supplementary Methods.
+Supplementary_Table_S3_ATLAS_Summary.xlsx	Recruitment_all_filters	76	17		Original MAG, assembly or recruitment worksheet; Table S3 and Supplementary Methods.
+Supplementary_Table_S3_ATLAS_Summary.xlsx	Recovery_categories	304	9		Original MAG, assembly or recruitment worksheet; Table S3 and Supplementary Methods.
+Supplementary_Table_S3_ATLAS_Summary.xlsx	Assembly_mapping	76	16		Original MAG, assembly or recruitment worksheet; Table S3 and Supplementary Methods.
+Supplementary_Table_S3_ATLAS_Summary.xlsx	MAG_only_mapping	76	16		Original MAG, assembly or recruitment worksheet; Table S3 and Supplementary Methods.
+Supplementary_Table_S3_ATLAS_Summary.xlsx	Abundance_comparison	76	9		Original MAG, assembly or recruitment worksheet; Table S3 and Supplementary Methods.
+Supplementary_Table_S3_ATLAS_Summary.xlsx	MAG_lengths	565	2		Original MAG, assembly or recruitment worksheet; Table S3 and Supplementary Methods.
+Supplementary_Table_S3_ATLAS_Summary.xlsx	MAG97_Q0	565	20		Original MAG, assembly or recruitment worksheet; Table S3 and Supplementary Methods.
+Supplementary_Table_S3_ATLAS_Summary.xlsx	MAG97_Q20	565	20		Original MAG, assembly or recruitment worksheet; Table S3 and Supplementary Methods.
+Supplementary_Table_S3_ATLAS_Summary.xlsx	MAG99_Q0	565	20		Original MAG, assembly or recruitment worksheet; Table S3 and Supplementary Methods.
+Supplementary_Table_S3_ATLAS_Summary.xlsx	MAG99_Q20	565	20		Original MAG, assembly or recruitment worksheet; Table S3 and Supplementary Methods.
+Supplementary_Table_S3_ATLAS_Summary.xlsx	Exact97_Q0	565	20		Original MAG, assembly or recruitment worksheet; Table S3 and Supplementary Methods.
+Supplementary_Table_S3_ATLAS_Summary.xlsx	Exact97_Q20	565	20		Original MAG, assembly or recruitment worksheet; Table S3 and Supplementary Methods.
+Supplementary_Table_S3_ATLAS_Summary.xlsx	Exact99_Q0	565	20		Original MAG, assembly or recruitment worksheet; Table S3 and Supplementary Methods.
+Supplementary_Table_S3_ATLAS_Summary.xlsx	Exact99_Q20	565	20		Original MAG, assembly or recruitment worksheet; Table S3 and Supplementary Methods.
 Supplementary_Table_S3_ATLAS_Summary.xlsx	DNA yields and diversity	19	11	Supporting/Yields/DNA_yield_and_diversity.tsv	60 µL elution; concentration source explicitly recorded; input read records not pairs.
 Supplementary_Table_S3_ATLAS_Summary.xlsx	RNA yields	3	6	Supporting/Yields/RNA_yield.tsv	60 µL; only three analyzed libraries.
 Supplementary_Table_S3_ATLAS_Summary.xlsx	Yield correlations	25	8	Supporting/Yields/yield_correlations.tsv	Descriptive sample-level sensitivity; not an independent-substrate test.
@@ -13,7 +33,11 @@ Supplementary_Table_S3_ATLAS_Summary.xlsx	Marker exact representation	38	6	Figur
 Supplementary_Table_S3_ATLAS_Summary.xlsx	Marker approximate recovery	38	6	Figure_2/sample_recovery_imperfect.tsv	Two differences per 60-nt window.
 Supplementary_Table_S3_ATLAS_Summary.xlsx	rpS3 primary	19	17	Figure_2/rpS3_primary_results.tsv	Primary rpS3 marker summaries.
 Supplementary_Table_S3_ATLAS_Summary.xlsx	Marker rarefaction summary	513	9	Figure_2/sample_rarefaction.tsv	Assembly-independent standardization and recovery.
-Supplementary_Table_S4_Ecological_Annotation.xlsx	Final revision guide	11	2	Final revision	Navigation and scope.
+Supplementary_Table_S4_Ecological_Annotation.xlsx	Table notes	13	2		Reader-facing scope, worksheet index and definitions. Decimal display precision explained.
+Supplementary_Table_S4_Ecological_Annotation.xlsx	S4_Ecological_Annotation	566	42		Curated/integrated genome-level annotations; Supporting/Metabolic_traits, B12 and Polymer_interaction.
+Supplementary_Table_S4_Ecological_Annotation.xlsx	Validated metabolic traits	565	45	Supporting/Metabolic_traits/MAG_ecological_traits_compact.tsv	Exact worksheet-to-TSV match.
+Supplementary_Table_S4_Ecological_Annotation.xlsx	Corrinoid traits	565	34		Curated/integrated genome-level annotations; Supporting/Metabolic_traits, B12 and Polymer_interaction.
+Supplementary_Table_S4_Ecological_Annotation.xlsx	Polymer localization	565	8		Curated/integrated genome-level annotations; Supporting/Metabolic_traits, B12 and Polymer_interaction.
 Supplementary_Table_S4_Ecological_Annotation.xlsx	Figure 3 trait matrix	565	19	Figure_3/MAG_trait_matrix.tsv	Final validated metabolic capacities for all 565 MAGs; not original categorical guild flags.
 Supplementary_Table_S4_Ecological_Annotation.xlsx	Carbon evidence	565	14	Supporting/Carbon/MAG_carbon_evidence.tsv	Independent broad and narrow carbon capacity criteria.
 Supplementary_Table_S4_Ecological_Annotation.xlsx	Dsr verified	565	68	Supporting/Dsr/MAG_Dsr_validated.tsv	Paired directional phylogenetic evidence.
@@ -22,7 +46,21 @@ Supplementary_Table_S4_Ecological_Annotation.xlsx	Bacterial B12 classes	565	55	S
 Supplementary_Table_S4_Ecological_Annotation.xlsx	Transporter flags	565	19	Supporting/Transporters/MAG_transport_traits.tsv	Candidate transporter systems with distinct-CDS requirement.
 Supplementary_Table_S4_Ecological_Annotation.xlsx	Figure 5 display flags	65	15	Figure_5/Figure5_tracks.tsv	Tracks actually plotted, including retained legacy N2/urea/oxidase flags; not equivalent to independent validated calls.
 Supplementary_Table_S4_Ecological_Annotation.xlsx	Nar carrier expression	393	13	Supporting/Nitrogen_respiration/NarG_all_carrier_MAGs.tsv	METABOLIC-reconciled NarG evidence; detail and expression in S9.
-Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	Final revision guide	10	2	Final revision	Navigation and scope.
+Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	Table notes	18	2		Reader-facing scope, worksheet index and definitions. Decimal display precision explained.
+Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	Strict_guilds	6	9		Derived ecological summaries and diagnostics; Supporting/Ecology_mapping_sensitivity, Ecology_replacement_stage, Ecology_interaction_stage or Figure_3, Supplementary_Figure_S3.
+Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	Summary	14	8		Derived ecological summaries and diagnostics; Supporting/Ecology_mapping_sensitivity, Ecology_replacement_stage, Ecology_interaction_stage or Figure_3, Supplementary_Figure_S3.
+Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	Distance_matrices	63	19		Derived ecological summaries and diagnostics; Supporting/Ecology_mapping_sensitivity, Ecology_replacement_stage, Ecology_interaction_stage or Figure_3, Supplementary_Figure_S3.
+Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	Definitions	8	3		Derived ecological summaries and diagnostics; Supporting/Ecology_mapping_sensitivity, Ecology_replacement_stage, Ecology_interaction_stage or Figure_3, Supplementary_Figure_S3.
+Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	Null models	270	16	Supporting/Ecology_mapping_sensitivity/null_summary.tsv	Exact worksheet-to-TSV match.
+Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	Null mapping ranges	30	8	Supporting/Ecology_mapping_sensitivity/mapping_null_ranges.tsv	Exact worksheet-to-TSV match.
+Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	Mapping dissimilarity	9	8	Supporting/Ecology_mapping_sensitivity/mapping_mean_dissimilarity.tsv	Exact worksheet-to-TSV match.
+Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	Sample scope	19	3	Supporting/Ecology_mapping_sensitivity/sample_manifest.tsv	Exact worksheet-to-TSV match.
+Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	Carrier occupancy	20	12	Supporting/Ecology_replacement_stage/mapping_occupancy_ranges.tsv	Exact worksheet-to-TSV match.
+Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	Carrier turnover	20	18	Supporting/Ecology_replacement_stage/original_between_habitat_turnover.tsv	Exact worksheet-to-TSV match.
+Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	Turnover sensitivity	20	16	Supporting/Ecology_replacement_stage/mapping_turnover_ranges.tsv	Exact worksheet-to-TSV match.
+Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	Interaction dispersion	18	9	Supporting/Ecology_interaction_stage/dispersion_contrasts.tsv	Exact worksheet-to-TSV match.
+Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	Interaction associations	420	12	Supporting/Ecology_interaction_stage/trait_associations.tsv	Exact worksheet-to-TSV match.
+Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	Interaction prevalence	84	9	Supporting/Ecology_interaction_stage/trait_prevalence.tsv	Exact worksheet-to-TSV match.
 Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	Marker object dissimilarity	10	6	Supporting/Sample_structure/marker_dissimilarity_summary.tsv	Pairwise descriptive summaries within and among objects; no substrate effect test.
 Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	Marker pairwise distances	160	5	Supporting/Sample_structure/marker_dissimilarity_pairs.tsv	All underlying marker-based pairwise distances.
 Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	S3 plot distances	459	4	Supplementary_Figure_S3/descriptive_pairwise_data.tsv	Final descriptive comparison in S3a.
@@ -30,17 +68,45 @@ Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	S3 plot nulls	18	1
 Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	Figure 3 trait totals	15	4	Figure_3/trait_summary.tsv	Validated gene-level capacity summary underlying Figure 3.
 Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	C1 network coverage	108	16	Supporting/C1_nulls/coverage_summary.tsv	Potential complementarity under specified conditional nulls.
 Supplementary_Table_S5_Taxonomic_Functional_Conservation.xlsx	C1 null summary	12	17	Supporting/C1_nulls/conditional_null_summary.tsv	Conditional null, not demonstrated interaction.
-Supplementary_Table_S6_Heterotroph_Integrated_Profiles.xlsx	Final revision guide	4	2	Final revision	Navigation and scope.
+Supplementary_Table_S6_Heterotroph_Integrated_Profiles.xlsx	Table notes	7	2		Reader-facing scope, worksheet index and definitions. Decimal display precision explained.
+Supplementary_Table_S6_Heterotroph_Integrated_Profiles.xlsx	heterotroph_integrated_profiles	379	34		Integrated heterotroph genome and abundance profiles; Table S4 and Supplementary Methods.
 Supplementary_Table_S6_Heterotroph_Integrated_Profiles.xlsx	Validated uptake candidates	379	19	Final manuscript / Supplementary Methods; derived summary as indicated	Original heterotroph/residual-guild panel; stage 8 KO-validated flags, all 565 genomes in S4.
-Supplementary_Table_S7_MEROPS.xlsx	Final revision guide	6	2	Final revision	Navigation and scope.
+Supplementary_Table_S7_MEROPS.xlsx	Table notes	9	2		Reader-facing scope, worksheet index and definitions. Decimal display precision explained.
+Supplementary_Table_S7_MEROPS.xlsx	Eligible CDS counts	5	3	Final manuscript / Supplementary Methods; derived summary as indicated	Verified directly from frozen polymer_registry.tsv.gz.
+Supplementary_Table_S7_MEROPS.xlsx	S7_MEROPS	20	8		Derived peptidase summaries; Supporting/Polymer_interaction and RNA_stage6_gene_evidence.
+Supplementary_Table_S7_MEROPS.xlsx	Category_definitions	5	3		Derived peptidase summaries; Supporting/Polymer_interaction and RNA_stage6_gene_evidence.
+Supplementary_Table_S7_MEROPS.xlsx	Localization RNA summary	33	10		Derived peptidase summaries; Supporting/Polymer_interaction and RNA_stage6_gene_evidence.
+Supplementary_Table_S7_MEROPS.xlsx	Family RNA	471	11		Derived peptidase summaries; Supporting/Polymer_interaction and RNA_stage6_gene_evidence.
+Supplementary_Table_S7_MEROPS.xlsx	Family category RNA	21	11		Derived peptidase summaries; Supporting/Polymer_interaction and RNA_stage6_gene_evidence.
+Supplementary_Table_S7_MEROPS.xlsx	MAG localization	565	5		Derived peptidase summaries; Supporting/Polymer_interaction and RNA_stage6_gene_evidence.
 Supplementary_Table_S7_MEROPS.xlsx	Distinct CDS per MAG	565	4	Supporting/Polymer_interaction/MEROPS_distinct_CDS_per_MAG.tsv	565 MAGs; distinct eligible CDS, localization thresholds distinct from historical hit/family counts.
-Supplementary_Table_S7_MEROPS.xlsx	Current counts	5	3	Final manuscript / Supplementary Methods; derived summary as indicated	Verified directly from frozen polymer_registry.tsv.gz.
 Supplementary_Table_S7_MEROPS.xlsx	Order distinct CDS	108	6	Final manuscript / Supplementary Methods; derived summary as indicated	Order-level distinct-CDS means, all 565 MAGs; computed from current per-MAG counts without reannotation.
-Supplementary_Table_S8_CAZymes.xlsx	Final revision guide	6	2	Final revision	Navigation and scope.
+Supplementary_Table_S8_CAZymes.xlsx	Table notes	9	2		Reader-facing scope, worksheet index and definitions. Decimal display precision explained.
+Supplementary_Table_S8_CAZymes.xlsx	Eligible CDS counts	5	3	Final manuscript / Supplementary Methods; derived summary as indicated	Verified directly from frozen polymer_registry.tsv.gz.
+Supplementary_Table_S8_CAZymes.xlsx	S8_CAZyme_modules	26	9		Derived CAZyme summaries; Supporting/Polymer_interaction and RNA_stage6_gene_evidence.
+Supplementary_Table_S8_CAZymes.xlsx	Family_key	7	3		Derived CAZyme summaries; Supporting/Polymer_interaction and RNA_stage6_gene_evidence.
+Supplementary_Table_S8_CAZymes.xlsx	Summary	5	2		Derived CAZyme summaries; Supporting/Polymer_interaction and RNA_stage6_gene_evidence.
+Supplementary_Table_S8_CAZymes.xlsx	Localization RNA summary	33	10		Derived CAZyme summaries; Supporting/Polymer_interaction and RNA_stage6_gene_evidence.
+Supplementary_Table_S8_CAZymes.xlsx	Family RNA	543	11		Derived CAZyme summaries; Supporting/Polymer_interaction and RNA_stage6_gene_evidence.
+Supplementary_Table_S8_CAZymes.xlsx	Family category RNA	27	11		Derived CAZyme summaries; Supporting/Polymer_interaction and RNA_stage6_gene_evidence.
+Supplementary_Table_S8_CAZymes.xlsx	MAG localization	565	5		Derived CAZyme summaries; Supporting/Polymer_interaction and RNA_stage6_gene_evidence.
 Supplementary_Table_S8_CAZymes.xlsx	Distinct CDS per MAG	565	4	Supporting/Polymer_interaction/CAZymes_distinct_CDS_per_MAG.tsv	565 MAGs; distinct eligible CDS, localization thresholds distinct from historical hit/family counts.
-Supplementary_Table_S8_CAZymes.xlsx	Current counts	5	3	Final manuscript / Supplementary Methods; derived summary as indicated	Verified directly from frozen polymer_registry.tsv.gz.
 Supplementary_Table_S8_CAZymes.xlsx	Order distinct CDS	108	6	Final manuscript / Supplementary Methods; derived summary as indicated	Order-level distinct-CDS means, all 565 MAGs; computed from current per-MAG counts without reannotation.
-Supplementary_Table_S9_Metatranscriptomics.xlsx	Final revision guide	19	2	Final revision	Navigation and scope.
+Supplementary_Table_S9_Metatranscriptomics.xlsx	Table notes	19	2		Reader-facing scope, worksheet index and definitions. Decimal display precision explained.
+Supplementary_Table_S9_Metatranscriptomics.xlsx	MAG transcript pools	565	10	Supporting/Polymer_interaction/MAG_expression_reference.tsv	Exact worksheet-to-TSV match.
+Supplementary_Table_S9_Metatranscriptomics.xlsx	C1 summary	168	10		Genome-resolved expression summaries; Supporting/RNA_stage6_gene_evidence, Polymer_interaction, Carbon, Sulfur, B12 and Nitrogen_respiration.
+Supplementary_Table_S9_Metatranscriptomics.xlsx	Sulfur carbon summary	132	10		Genome-resolved expression summaries; Supporting/RNA_stage6_gene_evidence, Polymer_interaction, Carbon, Sulfur, B12 and Nitrogen_respiration.
+Supplementary_Table_S9_Metatranscriptomics.xlsx	CBB co-detection	1683	10		Genome-resolved expression summaries; Supporting/RNA_stage6_gene_evidence, Polymer_interaction, Carbon, Sulfur, B12 and Nitrogen_respiration.
+Supplementary_Table_S9_Metatranscriptomics.xlsx	C1 sulfur co-detection	67	11		Genome-resolved expression summaries; Supporting/RNA_stage6_gene_evidence, Polymer_interaction, Carbon, Sulfur, B12 and Nitrogen_respiration.
+Supplementary_Table_S9_Metatranscriptomics.xlsx	Focal MAG gene expression	146	39		Genome-resolved expression summaries; Supporting/RNA_stage6_gene_evidence, Polymer_interaction, Carbon, Sulfur, B12 and Nitrogen_respiration.
+Supplementary_Table_S9_Metatranscriptomics.xlsx	B12 category	48	9		Genome-resolved expression summaries; Supporting/RNA_stage6_gene_evidence, Polymer_interaction, Carbon, Sulfur, B12 and Nitrogen_respiration.
+Supplementary_Table_S9_Metatranscriptomics.xlsx	B12 guild	174	10		Genome-resolved expression summaries; Supporting/RNA_stage6_gene_evidence, Polymer_interaction, Carbon, Sulfur, B12 and Nitrogen_respiration.
+Supplementary_Table_S9_Metatranscriptomics.xlsx	B12 producer categories	219	10		Genome-resolved expression summaries; Supporting/RNA_stage6_gene_evidence, Polymer_interaction, Carbon, Sulfur, B12 and Nitrogen_respiration.
+Supplementary_Table_S9_Metatranscriptomics.xlsx	Polymer localization	66	10	Supporting/Polymer_interaction/polymer_localization_expression.tsv	Exact worksheet-to-TSV match.
+Supplementary_Table_S9_Metatranscriptomics.xlsx	Polymer guild	255	11	Supporting/Polymer_interaction/polymer_guild_expression.tsv	Exact worksheet-to-TSV match.
+Supplementary_Table_S9_Metatranscriptomics.xlsx	Interaction summary	12	9	Supporting/Polymer_interaction/primary_system_expression.tsv	Exact worksheet-to-TSV match.
+Supplementary_Table_S9_Metatranscriptomics.xlsx	Interaction guild	48	10	Supporting/Polymer_interaction/primary_system_guild_expression.tsv	Exact worksheet-to-TSV match.
+Supplementary_Table_S9_Metatranscriptomics.xlsx	Interaction MAG	2784	13	Supporting/Polymer_interaction/primary_system_MAG_expression.tsv	Exact worksheet-to-TSV match.
 Supplementary_Table_S9_Metatranscriptomics.xlsx	Fig 6 expression	648	16	Figure_6/Figure_6_functional_data.tsv	Final Nar-reconciled functional plot input.
 Supplementary_Table_S9_Metatranscriptomics.xlsx	Fig 6 populations	24	7	Figure_6/Figure_6_population_data.tsv	Population transcript pools and display ranking.
 Supplementary_Table_S9_Metatranscriptomics.xlsx	Fig 7 expression	297	16	Figure_7/Figure_7_functional_data.tsv	Final Nar-reconciled functional plot input.
@@ -52,8 +118,8 @@ Supplementary_Table_S9_Metatranscriptomics.xlsx	NarG carriers	393	13	Supporting/
 Supplementary_Table_S9_Metatranscriptomics.xlsx	Nar focal evidence	9	61	Supporting/Nitrogen_respiration/focal_NarGH_evidence.tsv	Gene context of displayed focal NarG carriers.
 Supplementary_Table_S9_Metatranscriptomics.xlsx	Transporter community TPM	120	9	Supporting/Transporters/community_transporter_expression.tsv	Selected KO transporter expression; full per-MAG and role-level tables in Source Data.
 Supplementary_Table_S9_Metatranscriptomics.xlsx	POT PTR expression	301	34	Supporting/Transporters/POT_PTR_expression.tsv	Per-MAG distinct CDS and expression; all libraries.
-Supplementary_Table_S9_Metatranscriptomics.xlsx	RNA baseline audit	3	5	Supporting/RNA_competitive/baseline_audit.tsv	Original MAG-only counts reproduced exactly.
+Supplementary_Table_S9_Metatranscriptomics.xlsx	RNA mapping reproducibility	3	5	Supporting/RNA_competitive/baseline_audit.tsv	Original MAG-only counts reproduced exactly.
 Supplementary_Table_S9_Metatranscriptomics.xlsx	RNA competitive recruitment	96	4	Supporting/RNA_competitive/pair_recruitment.tsv	Separate sensitivity to expanded assembly reference.
 Supplementary_Table_S9_Metatranscriptomics.xlsx	RNA MAG comparison	565	28	Supporting/RNA_competitive/MAG_comparison.tsv	Matched per-MAG original vs competitive expression.
 Supplementary_Table_S9_Metatranscriptomics.xlsx	RNA replay QC	3	10	Supporting/RNA_competitive_replay/sample_replay_qc.tsv	Selected paired-read replay QC.
-Supplementary_Table_S9_Metatranscriptomics.xlsx	RNA focal locus audit	78	30	Supporting/RNA_competitive_replay/gene_read_audit.tsv	Selected locus evidence; not a correction to primary plot values.
+Supplementary_Table_S9_Metatranscriptomics.xlsx	RNA focal locus competition	78	30	Supporting/RNA_competitive_replay/gene_read_audit.tsv	Selected locus evidence; not a correction to primary plot values.

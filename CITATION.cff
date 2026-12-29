@@ -7,8 +7,8 @@ authors:
     given-names: Maxim
 repository-code: "https://github.com/MaxRubinBlum/palmahim-biofilm-ecology"
 license: MIT
-version: 0.2.0
-date-released: 2026-12-29
+version: 0.2.1
+date-released: 2026-12-30
 preferred-citation:
   type: article
   title: "Hydrocarbon seep biofilms share recurring metabolic capacities across diverse substrates"

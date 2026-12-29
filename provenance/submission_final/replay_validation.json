@@ -1,0 +1,29 @@
+{
+  "snapshot": "2026-12-30",
+  "submission_archives": "2026-12-29 reader-ready ZIP files",
+  "source_manifest_entries": 319,
+  "workbooks": 9,
+  "worksheets": 124,
+  "direct_worksheet_source_comparisons": 59,
+  "numeric_cells_unchanged_from_previous_workbooks": 286395,
+  "extended_checks": 33,
+  "yield_permutation_comparisons": 25,
+  "figure_exports": 63,
+  "main_figures": 7,
+  "supplementary_figures": 15,
+  "embedded_raster_matches": 22,
+  "replay_groups": [
+    "F2",
+    "F3",
+    "F6F7",
+    "S3",
+    "S6",
+    "S7S8",
+    "S9S11",
+    "S12S15"
+  ],
+  "synthetic_demo": "PASS",
+  "competitive_mapping_counter_parity": "PASS",
+  "archive_unit_tests": "PASS",
+  "scope": "All eight downstream replay groups use exact final Source Data; manual artwork is fingerprinted rather than claimed byte-identical. Whole-read, assembly and annotation pipelines were not rerun. Original S4/S5 alignments and full source metadata, the S1 synchronization inputs and two supplementary videos remain unavailable. No sequence-data release or journal submission was performed."
+}

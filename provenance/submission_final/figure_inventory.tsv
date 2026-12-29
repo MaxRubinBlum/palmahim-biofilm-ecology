@@ -1,0 +1,23 @@
+figure	source_directory	downstream_verification	exact_export_checksum
+1	No tabulated source (site map and imagery)	Artwork only	PASS
+2	Figure_2	F2	PASS
+3	Figure_3	F3	PASS
+4	Figure_4	Candidate edges/nodes checked; manual layout	PASS
+5	Figure_5	Tree/track/abundance checks; manual layout	PASS
+6	Figure_6	F6F7	PASS
+7	Figure_7	F6F7	PASS
+S1	Supplementary_Figure_S1	CTD data checks; historical annotation incomplete	PASS
+S2	Supplementary_Figure_S2	Tree/tip checks; annotated vector artwork	PASS
+S3	Supplementary_Figure_S3	S3	PASS
+S4	Supplementary_Figure_S4	Tree/tip checks; original alignment unavailable	PASS
+S5	Supplementary_Figure_S5	Tree/tip checks; original alignment unavailable	PASS
+S6	Supplementary_Figure_S6	S6	PASS
+S7	Supplementary_Figure_S7	S7S8	PASS
+S8	Supplementary_Figure_S8	S7S8	PASS
+S9	Supplementary_Figures_S9_S11	S9S11	PASS
+S10	Supplementary_Figures_S9_S11	S9S11	PASS
+S11	Supplementary_Figures_S9_S11	S9S11	PASS
+S12	Supplementary_Figures_S12_S15	S12S15	PASS
+S13	Supplementary_Figures_S12_S15	S12S15	PASS
+S14	Supplementary_Figures_S12_S15	S12S15	PASS
+S15	Supplementary_Figures_S12_S15	S12S15	PASS

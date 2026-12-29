@@ -57,9 +57,10 @@
   "quality_score_gt90": 229,
   "rpS3_bacterial_median_pct": 77.96699607938912,
   "rpS3_prokaryotic_median_pct": 77.43097639296317,
-  "source_verified_files": 336,
+  "source_verified_files": 319,
   "status": "PASS",
   "strict_extracellular_GH16_CDS": 56,
   "workbooks_verified": 9,
-  "worksheet_comparisons": 42
+  "worksheet_comparisons": 59,
+  "worksheets_indexed": 124
 }
