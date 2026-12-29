@@ -42,7 +42,7 @@ def equivalent(a,b):
 def validate(s,t):
     result={}
     m=records(s/'manifest.tsv')
-    require(len(m)==331 and len(set(r['path'] for r in m))==331,'Expected 331 unique source manifest records')
+    require(len(m)==336 and len(set(r['path'] for r in m))==336,'Expected 336 unique source manifest records')
     for row in m:
         p=s/row['path']
         require(p.is_file() and p.stat().st_size==int(row['bytes']) and sha(p)==row['sha256'], f'Source mismatch: {row["path"]}')
@@ -98,6 +98,18 @@ def validate(s,t):
     check('Fig4_methanol_edges',(ed.metabolite=='methanol').sum(),138);check('Fig4_formate_edges',(ed.metabolite=='formate').sum(),352)
     f=read('Figure_5/validated_genomic_flags.tsv')
     check('Fig5_complete_pMMO',f.PmoABC_complete_cluster.sum(),44);check('Fig5_complete_sMMO',f.sMMO_six_archived.sum(),3);check('Fig5_complete_MMO_union',(f.PmoABC_complete_cluster|f.sMMO_six_archived).sum(),45)
+    bio=meta.index[meta.role=='biofilm']
+    sob=d.guild.eq('Sulfur-oxidizing autotroph')
+    check('Thiotrichales_share_thiotroph_biofilms_pct',100*a.loc[sob & d.order.eq('Thiotrichales'),bio].sum().sum()/a.loc[sob,bio].sum().sum(),43.121833498974105)
+    i=read('Supporting/Ecology_interaction_stage/input_MAG_table.tsv')
+    mob=i[i.Ecological_guild.eq('Methanotroph')]
+    check('original_methanotroph_MAGs',len(mob),56)
+    check('original_methanotroph_T5SS_carriers',mob.T5SS.sum(),53)
+    check('original_methanotroph_T5SS_pct',100*mob.T5SS.mean(),94.64285714285714)
+    require(nodes.dropna(subset=['final_figure_number']).sort_values('final_figure_number').MAG.tolist()==['MAG100','MAG054','MAG098','MAG087','MAG477','MAG034','MAG104','MAG103','MAG028','MAG116','MAG049','MAG384','MAG133','MAG373','MAG377','MAG296','MAG012'],'Final Figure 4 labels mismatch')
+    dp=read('Supporting/Dsr/DsrAB_paired_phylogenetic_evidence.tsv')
+    dp=dp[dp.Both_complete70 & ~dp.Cross_model_ambiguous & dp.Unique_partner & dp.Direction_HMM.eq('Oxidative') & dp.Tree_family_A.eq('oxidative') & dp.Tree_family_B.eq('oxidative') & (dp.Occupancy_A>=.7)&(dp.Occupancy_B>=.7)]
+    check('oxidative_DsrAB_validated_pairs',len(dp),84)
     ds=read('Supporting/Dsr/MAG_Dsr_validated.tsv');check('oxidative_Dsr_pair_MAGs',ds.Dsr_oxidative_pair_phylogeny.sum(),79);check('oxidative_Dsr_near_EFH_or_L',ds.Dsr_oxidative_pair_EFH_or_L_near.sum(),71)
     tr=read('Supporting/Transporters/MAG_transport_traits.tsv').set_index('MAG').loc[f.loc[f.PmoABC_complete_cluster|f.sMMO_six_archived,'MAG']]
     for c,k in [('POT',32),('specific_peptide_ABC',0),('selected_sugar_ABC',0)]:check('complete_MMO_'+c,tr[c].sum(),k)

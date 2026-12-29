@@ -7,3 +7,8 @@ S5	C1 network	490 plotted links; 8611 focused candidates; no measured transfer	F
 S7/S8	Eligible CDS counts and strict localization	Distinct CDS; MEROPS inhibitors excluded; GH/PL only	Supporting/RNA_stage6_gene_evidence/polymer_gene_expression.tsv.gz
 S9	GH16 and gene-level expression	MAG124 share of qualifying GH16 TPM, 97.74% PT9 and 92.07% PT10	Supporting/RNA_stage6_gene_evidence/GH16_strict_extracellular_expression.tsv
 S9	RNA sample mapping	PT9=EGGPM36, PT10=EGGPM35, PM39=PT13	Supporting/Sample_structure/sample_inventory.tsv; Figure_6/; Figure_7/
+S4	Original guild denominator	18 biofilm samples; Thiotrichales share 43.1% of summed thiotroph abundance	Figure_3/MAG_abundance_pct.tsv; Figure_3/MAG_trait_matrix.tsv; Supporting/Sample_structure/sample_inventory.tsv
+S4	Original methanotroph T5SS	53/56 MAGs, 94.6%	Supporting/Ecology_interaction_stage/input_MAG_table.tsv
+S4	Oxidative DsrAB	84 validated pairs in 79 MAGs	Supporting/Dsr/DsrAB_paired_phylogenetic_evidence.tsv
+S6	Bacterial heterotroph profiles	379 bacterial MAGs in Other guild; 6 archaeal Other MAGs excluded	Supporting/Polymer_interaction/guild_reference.tsv
+S3	Original vector phylogeny artwork	Original annotated S2/S4/S5 PDFs; final SH-like support labels for S4/S5	Supplementary_Figure_S2/; Supplementary_Figure_S4/; Supplementary_Figure_S5/
