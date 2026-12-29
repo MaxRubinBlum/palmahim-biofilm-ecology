@@ -1,5 +1,7 @@
 # Nature Research Code and Software Submission Checklist mapping
 
+For the December 29 submission-final snapshot, begin with the [final analysis inventory](revision_inventory.md) and [exact archive verification and figure replay](../README.md#reproducibility). The original demo remains a synthetic smoke test, and the final archive tests require the two exact ZIPs accompanying the manuscript. Local validation covers 331 files, nine workbooks, 42 worksheets, eight figure replay groups and 25 yield comparisons.
+
 This repository is a collection of manuscript-specific analysis and figure-generation scripts rather than a standalone software package. The table below maps the Nature Research software checklist to concrete repository resources so that editors and reviewers can quickly verify each item.
 
 | Nature checklist item | Repository resource |
@@ -24,6 +26,6 @@ This repository is a collection of manuscript-specific analysis and figure-gener
 
 The public repository captures the **custom manuscript-specific computational steps** connecting curated genome annotations and abundance profiles to statistical results, tables and figures. Established third-party bioinformatic tools are not vendored. Their historical versions and parameters are reported in the manuscript Methods and Supplementary Table S2.
 
-The central abundance-weighted analyses can be reconstructed from Supplementary Tables S3 and S4 using `scripts/00_prepare_reproducibility_inputs.py`. The small simulated dataset under `demo/` is provided specifically so reviewers can test the code without requiring access to those manuscript data files.
+The historical central abundance-weighted analyses use `scripts/00_prepare_reproducibility_inputs.py`. For the final revision, use the matched Source Data and Supplementary Tables, and the current analysis crosswalk rather than assuming historical table layouts and trait definitions remain identical. The small simulated dataset under `demo/` is provided specifically so reviewers can test the code without requiring access to those manuscript data files.
 
 Large upstream annotation and transcriptomic intermediates are represented by provenance records and checksums rather than duplicated in this repository. This distinction is intentional and is described in the README and provenance documentation.
