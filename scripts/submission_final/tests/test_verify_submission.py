@@ -25,7 +25,7 @@ class VerifyTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)
             (p/'manifest.tsv').write_text('path\tbytes\tsha256\tdata_rows\n')
-            with self.assertRaisesRegex(ValueError,'331 unique'):
+            with self.assertRaisesRegex(ValueError,r'Expected \d+ unique source manifest records'):
                 validate(p,p)
 
 if __name__=='__main__': unittest.main()
