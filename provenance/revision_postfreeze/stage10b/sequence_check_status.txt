@@ -1,0 +1,1 @@
+Megablast complete for 186 observed gene/competitor combinations; single best HSP per pair.

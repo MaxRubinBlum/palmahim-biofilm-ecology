@@ -1,0 +1,8 @@
+category	contigs	bases
+MAG	142924	2099167365
+MAG_without_exact_assembly_counterpart	0	0
+additional:excluded_bin	414203	2422107069
+additional:no_assessed_bin	404279	1463279864
+additional:not_in_VAMB	1757363	2395337450
+additional:redundant_bin	178543	2280417195
+exact_MAG_copy_omitted	146035	2134945153

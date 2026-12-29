@@ -1,0 +1,4 @@
+sample	selected_unique_pairs	recovered_unique_pairs	exact_baseline_replay_pairs	tested_unique_pairs	same_MAG_default_Q20	equal_assembly_observed	better_assembly_observed	other_MAG_equal_better_observed	k_cap_reached
+PT9	761	761	761	761	180	450	131	0	304
+PT10	744	744	744	744	22	621	95	0	419
+PM39	692	692	691	691	94	528	67	0	490

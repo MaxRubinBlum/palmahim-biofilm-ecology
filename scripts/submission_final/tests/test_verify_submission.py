@@ -1,0 +1,31 @@
+"""Small synthetic tests; the full real-data audit requires submission ZIPs."""
+import sys, tempfile, unittest, zipfile
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from verify_submission import equivalent, unpack, validate
+
+class VerifyTests(unittest.TestCase):
+    def test_cells(self):
+        for a, b in [(None, ''), (True, 'TRUE'), (0, '0.0'), (1.23, '1.2300000000001'), ('MAG124', 'MAG124')]:
+            self.assertTrue(equivalent(a,b))
+        for a, b in [(None,'0'), (False,'TRUE'), (1.23, '1.24'), ('MAG124','MAG125')]:
+            self.assertFalse(equivalent(a,b))
+    def test_extract(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)
+            with zipfile.ZipFile(p/'ok.zip','w') as z:
+                z.writestr('data/example.tsv','a\tb\n1\t2\n')
+            unpack(p/'ok.zip', p/'ok')
+            self.assertEqual((p/'ok/data/example.tsv').read_text(), 'a\tb\n1\t2\n')
+            with zipfile.ZipFile(p/'bad.zip','w') as z:
+                z.writestr('../escape.txt','test')
+            with self.assertRaisesRegex(ValueError, 'Unsafe ZIP path'):
+                unpack(p/'bad.zip', p/'bad')
+    def test_incomplete_manifest(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)
+            (p/'manifest.tsv').write_text('path\tbytes\tsha256\tdata_rows\n')
+            with self.assertRaisesRegex(ValueError,'331 unique'):
+                validate(p,p)
+
+if __name__=='__main__': unittest.main()

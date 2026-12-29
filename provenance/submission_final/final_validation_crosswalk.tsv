@@ -1,0 +1,9 @@
+supplementary_table	topic	final_definition_or_check	source_data_path
+S3	genome_quality	565 MAGs; 348 joint QC; 229 score >90	Table S3; Supplementary_Figure_S2/bacterial_tip_metadata.tsv
+S3	rpS3 primary	77.4% median prokaryotic; 78.0% bacterial-only	Figure_2/rpS3_primary_results.tsv; Supplementary_Figures_S9_S11/rps3_primary.tsv
+S3	Sample inventory	19 metagenomes; 18 surface biofilms, six sampled objects; 1 anemone	Supporting/Sample_structure/sample_inventory.tsv
+S4	Bacterial B12 classes	Final descriptive group means use PM39 as plastic	Supporting/B12/MAG_B12_integrated.tsv; Supporting/B12/final_sample_profiles.tsv; Supporting/B12/final_habitat_profiles.tsv
+S5	C1 network	490 plotted links; 8611 focused candidates; no measured transfer	Figure_4/; Supporting/C1_*
+S7/S8	Eligible CDS counts and strict localization	Distinct CDS; MEROPS inhibitors excluded; GH/PL only	Supporting/RNA_stage6_gene_evidence/polymer_gene_expression.tsv.gz
+S9	GH16 and gene-level expression	MAG124 share of qualifying GH16 TPM, 97.74% PT9 and 92.07% PT10	Supporting/RNA_stage6_gene_evidence/GH16_strict_extracellular_expression.tsv
+S9	RNA sample mapping	PT9=EGGPM36, PT10=EGGPM35, PM39=PT13	Supporting/Sample_structure/sample_inventory.tsv; Figure_6/; Figure_7/

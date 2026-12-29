@@ -27,6 +27,8 @@ jobs:
           python -m pip install -r requirements.txt
       - name: Compile Python scripts
         run: python -m compileall -q scripts
+      - name: Test submission archive verifier
+        run: python -m unittest discover -s scripts/submission_final/tests -v
       - name: Run synthetic reviewer demo
         run: python scripts/run_demo.py --outdir outputs/demo_ci
 
